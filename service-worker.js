@@ -7,9 +7,9 @@ var CORE_FILES = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./icon-maskable-512.png"
+  "./%C3%8Dcone%20192.png",
+  "./%C3%8Dcone%20512.png",
+  "./%C3%8Dcone%20maskable.png"
 ];
 
 self.addEventListener("install", function (event) {

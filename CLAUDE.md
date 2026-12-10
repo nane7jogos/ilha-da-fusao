@@ -6,4 +6,4 @@
 - PixelRatio máximo 1,5; renderização pausa com a aba oculta; geometrias/materiais compartilhados.
 - Botão Sair fixo em todas as telas. Missões só dentro do painel 🎯 Missões (selo 🎁 quando há recompensa).
 - Atualizações nunca exigem desinstalar; saves antigos são convertidos, nunca apagados.
-- Ícones PNG são enviados pela Marilane no site do GitHub (o caminho do Muse só envia texto UTF-8).
+- Ícones PNG são enviados pela Marilane no site do GitHub (o caminho do Muse só envia texto UTF-8). No repositório eles ficaram com os nomes `Ícone 192.png`, `Ícone 512.png` e `Ícone maskable.png`; manifesto, HTML e service worker apontam para esses nomes em URL codificada.
